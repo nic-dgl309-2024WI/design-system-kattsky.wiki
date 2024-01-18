@@ -15,14 +15,14 @@ An interior designer who aims to create a visually stunning landscape where her 
 A freelance content writer who is seeking inspiration for fresh ideas to help exceed client expectations.
 
 ### Noah Bloomington
-A seasoned gardening contractor who is managing multiple landscaping projects concurrently looking for cost-effective way to source plants.
+A seasoned gardening contractor who is managing multiple landscaping projects who is looking for cost-effective way to source plants.
 
 ## Need statements
 Rose, a landscape enthusiast who needs a way to elevate her outdoor space's aesthetics and functionality so that she can seamlessly integrate her love for design into her home's exterior. 
 
 Penn, a content writer who needs a way to accelerate his creative process so that he can efficiently produce fresh, high-quality content for various clients. 
 
-Noah, a seasoned gardening contractor specializing in landscaping projects who needs a way to  refine the process of choosing and delivering plants so that he can secure high-quality plants within the specified timeline for his landscaping projects.
+Noah, a seasoned gardening contractor specializing in landscaping projects who needs a way to  refine the plant selection and delivery procedure so that he can effectively obtain these high-quality plants for his projects on time.
 
 ## Call to actions
 * Boost online presence: Join the conversation (social links), Read our latest insights (latest blogpost)
