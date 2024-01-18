@@ -25,31 +25,33 @@ Penn, a content writer who needs a way to accelerate his creative process so tha
 Noah, a seasoned gardening contractor specializing in landscaping projects who needs a way to  refine the process of choosing and delivering plants so that he can secure high-quality plants within the specified timeline for his landscaping projects.
 
 ## Call to actions
-* Boost online presence: Join the Conversation (social links), Read Our Latest Insights (latest blogpost)
-* Customer engagement and education: Drop Us a Line (email/phone), Unlock Exclusive Content - Subscribe Today (newsletter)
+* Boost online presence: Join the conversation (social links), Read our latest insights (latest blogpost)
+* Customer engagement and education: Chat with us (email/phone), Stay in the loop with us! (newsletter)
 
 ## Content outline
 ### Universal content
 1. Header
-* content 1
-* content 2
-* content 3
-* content 4
+* Logo
+* Home
+* Our Journey
+* Our Offerings
+* Green Tips
+* Chat with us
 2. Footer
-* content 1
-* content 2
-* content 3
-* content 4
+* Logo
+* Navigation links
+* Copyright
+* Social Links
 ### Homepage
-* block 1
-* block 2
-* block 3
-* block 4
-* block 5
-
+* Header
+* Grow Beautifully (Products)
+* At Outback Nursery, You Get More! (Delivery & Gardener's Tips)
+* Testimonials
+* Newsletter Subscription
+* Footer
 ### Products page
-* header
-* block 2
-* block 3
-* block 4
-* footer
+* Header
+* Product Description
+* Plant Care Tips
+* Newsletter Subscription
+* Footer
