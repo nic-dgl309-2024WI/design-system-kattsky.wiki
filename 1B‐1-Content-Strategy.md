@@ -43,15 +43,50 @@ Noah, a seasoned gardening contractor specializing in landscaping projects who n
 * Copyright
 * Social Links
 ### Homepage
-* Header
-* Grow Beautifully (Products)
-* At Outback Nursery, You Get More! (Delivery & Gardener's Tips)
-* Testimonials
-* Newsletter Subscription
-* Footer
-### Products page
-* Header
-* Product Description
-* Plant Care Tips
-* Newsletter Subscription
-* Footer
+1. Header
+2. Grow Beautifully (Products)
+3. At Outback Nursery, You Get More! (Delivery & Gardener's Tips)
+4. Testimonials
+5. Newsletter Subscription
+6. Footer
+### About Us
+1. Header
+2. Outback Nursery Story
+3. How Can We Help You? (Contact Us landing page)
+4. Footer
+### Our Offerings
+1. Header
+2. Product category (in cards)
+3. Seasonal Scoop (Gift Certificates, Offers, Available Plants, Peak Season)
+4. Newsletter Subscription
+5. Footer
+### Category page
+1. Header
+2. Banner image with name of category overlay
+3. List of of subcategories in cards
+4. Footer
+### Selected Product page
+1. Header
+2. Product Description
+3. Plant Care Tips
+4. About Us (We are know for our trees..)
+5. Testimonial
+6. Footer
+### Green Tips
+1. Header
+2. Plant Care
+3. Annette's Favorite in cards
+4. Favorite Websites
+5. Newsletter Subscription
+6. Footer
+### Annette's Favorite blogpost 
+1. Header
+2. Banner image with name of category overlay
+3. Blogpost
+4. Footer
+### Contact Us
+1. Header
+2. Explore Our Space (map)
+3. Hours of Operation
+4. Chat with us (phone and email info)
+5. Footer
