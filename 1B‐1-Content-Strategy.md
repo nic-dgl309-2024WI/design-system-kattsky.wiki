@@ -5,7 +5,7 @@
 * Boost online presence
 * Customer engagement and education
 
-Overall, be the go-to garden nursery in the Comox Valley
+Overall, be the go-to garden nursery in the Comox Valley.
 
 ## User personas
 ### Rose Bloomfield
@@ -15,7 +15,7 @@ An interior designer who aims to create a visually stunning landscape where her 
 A freelance content writer who is seeking inspiration for fresh ideas to help exceed client expectations.
 
 ### Noah Bloomington
-A seasoned gardening contractor who is managing multiple landscaping projects who is looking for cost-effective way to source plants.
+A seasoned gardening contractor who is managing multiple landscaping projects is looking for a cost-effective way to source plants.
 
 ## Need statements
 Rose, a landscape enthusiast who needs a way to elevate her outdoor space's aesthetics and functionality so that she can seamlessly integrate her love for design into her home's exterior. 
@@ -25,7 +25,8 @@ Penn, a content writer who needs a way to accelerate his creative process so tha
 Noah, a seasoned gardening contractor specializing in landscaping projects who needs a way to  refine the plant selection and delivery procedure so that he can effectively obtain these high-quality plants for his projects on time.
 
 ## Call to actions
-* Boost online presence: Join the conversation (social links), Read our latest insights (latest blogpost)
+* Market expansion to increase sales: Get in touch to discuss your needs with us (consultation), Gift joy and savings (gift certificates), Shop now and save (offers)
+* Boost online presence: Stay tuned (social links), Stay informed and inspired (blogpost)
 * Customer engagement and education: Chat with us (email/phone), Stay in the loop with us! (newsletter)
 
 ## Content outline
@@ -44,11 +45,12 @@ Noah, a seasoned gardening contractor specializing in landscaping projects who n
 * Social Links
 ### Homepage
 1. Header
-2. Grow Beautifully (Products)
-3. At Outback Nursery, You Get More! (Delivery & Gardener's Tips)
-4. Testimonials
-5. Newsletter Subscription
-6. Footer
+2. Hero image 
+3. Grow Beautifully (Products)
+4. At Outback Nursery, You Get More! (Delivery & Green Tips)
+5. Testimonials
+6. Newsletter Subscription
+7. Footer
 ### About Us
 1. Header
 2. Outback Nursery Story
@@ -63,7 +65,7 @@ Noah, a seasoned gardening contractor specializing in landscaping projects who n
 ### Category page
 1. Header
 2. Banner image with name of category overlay
-3. List of of subcategories in cards
+3. List of subcategories in cards
 4. Footer
 ### Selected Product page
 1. Header
