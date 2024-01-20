@@ -92,4 +92,5 @@ Noah, a seasoned gardening contractor specializing in landscaping projects who n
 2. Explore Our Space (map)
 3. Hours of Operation
 4. Chat with us (phone and email info)
-5. Footer
+5. Consultation (Calendly)
+6. Footer
