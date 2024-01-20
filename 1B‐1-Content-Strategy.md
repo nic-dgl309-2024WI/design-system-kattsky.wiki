@@ -37,12 +37,13 @@ Noah, a seasoned gardening contractor specializing in landscaping projects who n
 * Our Journey
 * Our Offerings
 * Green Tips
-* Chat with us
+* Chat with us (button)
 2. Footer
 * Logo
-* Navigation links
-* Copyright
+* About Us column footer links
+* Contact Us column
 * Social Links
+* Copyright
 ### Homepage
 1. Header
 2. Hero image 
@@ -59,7 +60,7 @@ Noah, a seasoned gardening contractor specializing in landscaping projects who n
 ### Our Offerings
 1. Header
 2. Product category (in cards)
-3. Seasonal Scoop (Gift Certificates, Offers, Available Plants, Peak Season)
+3. Seasonal Scoop (Gift Certificates, Offers, We also carry, Peak Season)
 4. Newsletter Subscription
 5. Footer
 ### Category page
@@ -71,8 +72,8 @@ Noah, a seasoned gardening contractor specializing in landscaping projects who n
 1. Header
 2. Product Description
 3. Plant Care Tips
-4. About Us (We are know for our trees..)
-5. Testimonial
+4. About Us (You know us for our Trees and Shrubs)
+5. Testimonials
 6. Footer
 ### Green Tips
 1. Header
