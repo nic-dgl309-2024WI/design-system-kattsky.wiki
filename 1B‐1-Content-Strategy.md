@@ -40,9 +40,11 @@ Noah, a seasoned gardening contractor specializing in landscaping projects who n
 * Chat with us (button)
 2. Footer
 * Logo
-* About Us column footer links
-* Contact Us column
-* Social Links
+* About Us column links
+* Our Offerings column links
+* Green Tips column links
+* Socials icons
+* Contact Us column links
 * Copyright
 ### Homepage
 1. Header
@@ -52,17 +54,19 @@ Noah, a seasoned gardening contractor specializing in landscaping projects who n
 5. Testimonials
 6. Newsletter Subscription
 7. Footer
-### About Us
+### Our Journey (About Us)
 1. Header
 2. Outback Nursery Story
-3. How Can We Help You? (Contact Us landing page)
-4. Footer
-### Our Offerings
-1. Header
-2. Product category (in cards)
-3. Seasonal Scoop (Gift Certificates, Offers, We also carry, Peak Season)
-4. Newsletter Subscription
+3. Our Team
+4. How Can We Help You? (Contact Us landing page)
 5. Footer
+### Our Offerings (Products and Services)
+1. Header
+2. Products category (in cards)
+3. Services (in cards)
+4. Seasonal Scoop (Offers, Gift Certificates, We also carry, Peak Season plants)
+5. Newsletter Subscription
+6. Footer
 ### Category page
 1. Header
 2. Banner image with name of category overlay
@@ -70,14 +74,15 @@ Noah, a seasoned gardening contractor specializing in landscaping projects who n
 4. Footer
 ### Selected Product page
 1. Header
-2. Product Description
-3. Plant Care Tips
-4. About Us (You know us for our Trees and Shrubs)
-5. Testimonials
-6. Footer
+2. Card with plant image, name and scientific name with price
+3. Product Description
+4. Plant Care Tips
+5. About Us (You know us for our Trees and Shrubs)
+6. Testimonials
+7. Footer
 ### Green Tips
 1. Header
-2. Plant Care
+2. Planting Guide
 3. Annette's Favorite in cards
 4. Favorite Websites
 5. Newsletter Subscription
@@ -86,11 +91,21 @@ Noah, a seasoned gardening contractor specializing in landscaping projects who n
 1. Header
 2. Banner image with name of category overlay
 3. Blogpost
-4. Footer
+4. Annette's Favorite blogposts list 
+5. Footer
+### Services page
+1. Header
+2. Delivery
+3. Post-purchase care
+4. Consultation
+5. Workshop Calendar
+6. Testimonials
+7. Footer
 ### Contact Us
 1. Header
 2. Explore Our Space (map)
 3. Hours of Operation
 4. Chat with us (phone and email info)
-5. Consultation (Calendly)
-6. Footer
+5. Contact Us Directly form
+6. Consultation (Calendly)
+7. Footer
