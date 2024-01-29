@@ -1,1 +1,1 @@
-<img width="621" alt="Site Map" src="https://github.com/nic-dgl309-2024WI/design-system-kattsky/assets/144481854/2bc46d7b-657f-420b-a20e-c59eb15c65f7">
+![image](https://github.com/nic-dgl309-2024WI/design-system-kattsky/assets/144481854/b3aba486-2d0d-491e-aa48-1938ce32b4ff)
