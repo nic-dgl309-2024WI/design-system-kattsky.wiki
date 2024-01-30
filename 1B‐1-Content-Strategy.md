@@ -51,7 +51,7 @@ Noah, a seasoned gardening contractor specializing in landscaping projects who n
 2. Grow Beautifully (Products)
 3. At Outback Nursery, You Get More! (Delivery & Green Tips)
 4. Testimonials
-5. Newsletter Subscription
+5. Newsletter Subscription - CTA: Stay in the loop with us!
 ### Our Offerings (Products and Services)
 1. Products category (card: category name, category image)
 2. Garden Oasis Essentials (Items we carry in card: image, name, price)
@@ -68,19 +68,19 @@ Noah, a seasoned gardening contractor specializing in landscaping projects who n
 ### Services page
 1. Delivery
 2. Post-purchase care
-3. Consultation section (CTA: Chat with Our Garden Expert)
+3. Green Guidance Hub section (CTA: Chat with Our Garden Expert > Contact Us landing page)
 4. Workshop Calendar
 5. Testimonials
 ### Green Tips
 1. Planting Guide
-2. Annette's Favorite in cards
+2. Foliage Favorites in cards
 3. Favorite Websites
-4. Newsletter Subscription
-### Annette's Favorite blogpost 
+4. Newsletter Subscription - CTA: Stay in the loop with us!
+### Foliage Favorites page 
 1. Banner image with name of category overlay
 2. Blogpost
-3. Annette's Favorite blogposts list 
-4. Newsletter Subscription
+3. Foliage Favorites list 
+4. Newsletter Subscription - CTA: Stay in the loop with us!
 ### Our Journey (About Us)
 1. Our Story (heading with short intro)
 2. Our Roots
