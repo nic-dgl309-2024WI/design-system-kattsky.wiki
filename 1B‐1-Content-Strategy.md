@@ -48,8 +48,8 @@ Noah, a seasoned gardening contractor specializing in landscaping projects who n
 * Copyright
 ### Homepage
 1. Hero image 
-2. Grow Beautifully (Products)
-3. At Outback Nursery, You Get More! (Services, Green Tips, Seasonal Scoop)
+2. Featured Products Category - Heading: Grow Beautifully (Featured categories card: Category Image Category Name)
+3. Services and more section - Heading: At Outback Nursery, You Get More! (Card: Services, Green Tips, Seasonal Scoop)
 4. Testimonials section - Heading: You’re in Good Hands
 5. Newsletter Subscription - CTA: Stay in the loop with us!
 ### Our Offerings (Products and Services)
@@ -68,9 +68,9 @@ Noah, a seasoned gardening contractor specializing in landscaping projects who n
 4. Testimonials section - Heading: You’re in Good Hands
 ### Services page
 1. Delivery - CTA: Easy Greenery, Delivered!
-2. Post-purchase care - CTA: Chat with Our Garden Expert
-3. Green Guidance Hub section (CTA: Book Time with our Garden Expert  > Consultation booking with Calendly)
-4. Workshop Calendar - CTA: Save Your Spot Asap!
+2. Workshop Calendar - CTA: Save Your Spot Asap!
+3. Post-purchase care - CTA: Chat with Our Garden Expert
+4. Green Guidance Hub section (CTA: Book Time with our Garden Expert  > Consultation booking with Calendly) 
 5. Testimonials section - Heading: You’re in Good Hands
 ### Green Tips
 1. Planting Guide
