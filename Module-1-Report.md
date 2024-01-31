@@ -44,7 +44,7 @@
 12. Add CTA to newsletter subscription section across the site (appearing in Homepage, Green Tips, Foliage Favorites pages) - CTA: Stay in the loop with us
 13. Updated sitemap 
 ## Reflection
-This design process has been a great learning experience. Developing a strong content strategy helps ensure the content structure meets both business goals and user needs. I also learned how important the role of information architecture is in organising information into hierarchies and categories, plus how using clear labels like headings and CTAs can greatly enhance the efficiency of website navigation. In other words, this process underscores the critical interplay between thoughtful content planning and effective sitemap design. <br>
+This design process has been a great learning experience. The goal was to ensure users retrieved the information they needed within 3-4 clicks. So developing a strong content strategy can assist in satisfying user needs while keeping in alignment with business goals. I also learned how important the role of information architecture is in achieving that goal, as it aims to organise information into hierarchies and categories. On top of that, the use of clear labels like headings and CTAs can greatly enhance the efficiency of website navigation as they serve as signposts in user navigation. In other words, this process underscores the critical interplay between thoughtful content planning and effective sitemap design. <br>
 I'm optimistic about the potential of my content strategy.
 
 
