@@ -48,12 +48,17 @@
 * Revised letter-spacing utility class names for more flexibility in its use rather than restrict to specific font functions.
 
 ## Reflection
+**What did you learn?**
+
 I appreciate the value of using the BEM naming convention as it did help make the design process quicker to manage because the styling rules can be applied consistently across different components. With more pages being added, maintaining the styles is manageable. Although, it may have limited flexibility with deeply nested elements. And this is where the modifier classes comes in.
 
-We've also placed emphasis on usability and accessibility throughout this stage. Class discussion on typography, further research, and conducting color accessibility test helped identify usability barriers. The result then informed the typeface and color palette for the Outback Nursery redesign project.
+**Did anything really ‘click’ for you in this part of your project?**
 
+We've placed emphasis on usability and accessibility throughout this stage. Class discussion on typography, further research, and conducting color accessibility test helped identify usability barriers. The result then informed the typeface and color palette for the Outback Nursery redesign project. Additionally, the feedback I've received offered a lot of guidance to improve the design aesthetic and overall user experience of the website.
 
+**How are you feeling about your project overall?**
 
+The project has been progressing well. And I'm optimistic about its successful outcome.
 
 
 
