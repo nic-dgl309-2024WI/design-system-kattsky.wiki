@@ -1,5 +1,8 @@
 # Testing Outback Nursery home page
 ## Quality Assurance Testing
+
+<img width="1087" alt="qa-test-before" src="https://github.com/nic-dgl309-2024WI/design-system-kattsky/assets/144481854/24b16b45-5916-47bd-8f55-5ad27fee5426">
+
 **Navigation**
 
 **Functionality**
