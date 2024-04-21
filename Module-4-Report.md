@@ -44,6 +44,6 @@ In the process, my coding skills have been sharpened as I performed research and
 * Set precise widths for accordion and testimonial slides to eliminate movement upon interaction.
 * Introduced hover effects with animation to enhance engagement on CTA buttons.
 * Introduced hover effects and redirects on services and blog cards to make the interface more intuitive and allows users to access additional information easily.
-* Added a required field form validation in the newsletter subscription form.
+* Added a call prompt on mobile view.
 * Refined the logo's border to match the style of the rest of the page.
 * Added more content in the 'Unlock Nature's Palette' (product category) section to fill the available spaces.
